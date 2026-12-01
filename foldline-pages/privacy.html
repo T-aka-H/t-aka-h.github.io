@@ -5,66 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Foldline — Privacy Policy</title>
 <style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-    background: #05070D;
-    color: #EAF2FF;
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 40px 20px 80px;
-    line-height: 1.7;
-  }
-  h1 { color: #EAF2FF; }
-  h2 { color: rgba(234, 242, 255, 0.85); margin-top: 28px; }
-  p, li { color: rgba(234, 242, 255, 0.78); }
-  a { color: #6cb8ff; }
-  .last { color: rgba(234, 242, 255, 0.40); font-size: 12px; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", sans-serif; background: #E6EBE2; color: #304A42; max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; line-height: 1.8; }
+  h1 { font-family: Georgia, "Hiragino Mincho ProN", serif; font-weight: 400; font-size: 34px; letter-spacing: 2px; margin-bottom: 4px; }
+  h2 { font-family: Georgia, "Hiragino Mincho ProN", serif; font-weight: 400; font-size: 21px; margin-top: 36px; border-top: 1px solid #C5CFC2; padding-top: 18px; }
+  h3 { font-size: 16px; margin-bottom: 4px; }
+  p, li { color: #3F564E; }
+  a { color: #466854; }
+  .tag, .last, .footer, .lang { color: #50645B; font-size: 13px; }
+  .lang { text-align: right; }
+  .footer { margin-top: 60px; }
+  ul { padding-left: 22px; }
 </style>
 </head>
 <body>
 
+<p class="lang"><a href="privacy-ja.html">日本語</a></p>
 <h1>Foldline — Privacy Policy</h1>
-<p class="last">Last updated: 2026-08-01 (v1.0.2 — added Anonymous Usage Statistics section)</p>
+<p class="last">Last updated: 2026-12-02 (version 2.0 — the app no longer shows ads or uses Game Center; added In-App Purchase)</p>
 
-<p>This Privacy Policy describes how Foldline ("the App") handles user information.</p>
+<p>This Privacy Policy describes how Foldline ("the App") handles information. The main sections describe version 2.0 and later. Earlier versions are described under "Versions before 2.0".</p>
 
-<h2>Data Collection</h2>
-<p>The App collects no personal data. Local game state — best score, total play time, settings — is stored on your device using iOS UserDefaults and never leaves it. The only thing the developer receives is the anonymous usage counts described under "Anonymous Usage Statistics" below.</p>
+<h2>Information We Collect</h2>
+<p>The App collects no personal data. It has no account, shows no ads, and does not track you. The only thing sent from the App is the anonymous count described under "Network Communication" below.</p>
 
-<h2>Anonymous Usage Statistics</h2>
-<p>To decide which parts of the game are worth maintaining, the App sends <strong>anonymous usage counts</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare). What is counted, all as <strong>totals (aggregates) only</strong>: how many times the app is opened, a game is started, a game-over is reached, a mini-game is triggered, the leaderboard is opened, and an interstitial ad is requested.</p>
-<p><strong>What is sent (only this):</strong> a fixed, predefined event name plus the app version number. Nothing else.</p>
-<p><strong>What is never sent:</strong> no name, email, device identifier (IDFA / IDFV), advertising ID, location, scores, play time, or which mini-game you got.</p>
-<p><strong>No individual can be identified or tracked through these counts:</strong> the App assigns <strong>no persistent identifier</strong> to a device or user for this purpose (no device ID, no session ID). All that is stored is "how many times, in total, something happened" — there is no key to join these counts on, so they cannot become a per-player log or profile. Your IP address is not logged, stored, or used.</p>
-<p><strong>These counts are separate from advertising.</strong> They go only to the developer's own server and are <strong>never combined with anything Google AdMob collects</strong>, nor shared with Google, Firebase, Meta, or any other third party. The ATT prompt described below concerns AdMob only; these anonymous counts do not depend on your answer to it and are not tracking under ATT.</p>
-<p>The App displays advertisements via Google AdMob. Google AdMob may collect device identifiers (e.g., IDFA when granted via App Tracking Transparency, or anonymous identifiers when not granted) to serve and attribute ads. Please see "Advertising (AdMob)" below for details.</p>
+<h2>On-Device Processing</h2>
+<p>Your puzzle progress (which puzzles you solved, the folds of the puzzle in play, whether a hint was used) is stored on your device only and never leaves it. Deleting the App deletes this data.</p>
 
-<h2>Advertising (AdMob)</h2>
-<p>The App uses <strong>Google AdMob</strong> to display interstitial ads (full-screen ads shown between game sessions, after the game-over screen at a low frequency with cooldown to avoid back-to-back display).</p>
-<p>To respect Apple's App Tracking Transparency (ATT) framework, the App will ask for your permission before tracking activity across other companies' apps and websites. You can <strong>decline</strong> this prompt and the App will function exactly the same — only ads will be less personalized.</p>
-<p>Google AdMob's privacy practices, including details on data collection and EU/US user rights (GDPR/CCPA), are documented at: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
-<p>The App enforces a <strong>maximum content rating of "Parental Guidance" (PG)</strong> at the SDK level, blocking sexual content, dating, gambling, alcohol/tobacco promotion, and similar categories from appearing as ads. We additionally block sensitive ad categories on the AdMob console.</p>
+<h2>Device Permissions</h2>
+<p>The App requests no device permissions (no camera, photos, microphone, location, contacts or tracking permission).</p>
 
-<h2>Game Center</h2>
-<p>If you choose to sign in to Game Center (a service provided by Apple), the App submits your best score and total play time to Apple's leaderboards. Score submission is handled entirely by Apple's GameKit framework. The developer does not have access to your Game Center identity or scores beyond what is publicly visible on the leaderboard.</p>
-<p>Game Center is governed by Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
+<h2>Network Communication</h2>
+<p>To see whether the App is being used at all, it sends an <strong>anonymous count</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare) when the App is opened.</p>
+<p><strong>What is sent (only this):</strong> a fixed event name ("the app was opened") and the app version number.</p>
+<p><strong>What is never sent:</strong> no name, email, device identifier (IDFA / IDFV), advertising ID, location, or puzzle progress. No persistent identifier is assigned to a device or user, so the counts cannot be turned into a log or profile of any person. Your IP address is not logged, stored or used.</p>
+<p>The App contains no third-party analytics or advertising SDK.</p>
 
-<h2>Local Storage</h2>
-<p>The App stores progress data (best score, cumulative play time, BGM preference, onboarding completion flag) locally on your device using iOS UserDefaults. This data never leaves your device.</p>
+<h2>In-App Purchase</h2>
+<p>Foldline Pro is an optional one-time purchase that unlocks additional puzzles. Purchases are processed by Apple through the App Store. The developer does not receive your name, Apple Account, or payment details. The App only checks with Apple, on your device, whether the purchase exists.</p>
 
-<h2>Third Parties</h2>
-<p>The App integrates with the following third-party services:</p>
+<h2>Versions before 2.0</h2>
+<p>Versions 1.0–1.0.2 were a different, timed game, and behaved differently:</p>
 <ul>
-<li><strong>Google AdMob</strong> — interstitial advertising. PG-rated content only. See "Advertising" section above.</li>
-<li>The developer's own endpoint (<code>collect.appline.app</code>) for the anonymous counts described above — not a third party, and no analytics SDK is involved.</li>
-<li>Apple's own frameworks (SwiftUI, Core Haptics, GameKit, AVFoundation, App Tracking Transparency) — these are not third parties.</li>
+<li><strong>Advertising</strong> — those versions displayed interstitial ads via Google AdMob and asked for permission under Apple's App Tracking Transparency before any tracking. Google AdMob could collect device identifiers to serve and attribute ads; see <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</li>
+<li><strong>Game Center</strong> — if you signed in to Game Center, those versions submitted your best score and longest game to Apple's leaderboards through Apple's GameKit framework.</li>
+<li><strong>Anonymous counts</strong> — in addition to app opens, those versions counted, as totals only, games started and finished, mini-games triggered, leaderboard views and ad requests.</li>
 </ul>
+<p>Updating to version 2.0 or later removes all of the above.</p>
 
-<h2>Children</h2>
-<p>The App is suitable for ages 4 and up (Apple Age Rating 4+). It does not knowingly collect data from children under 13 (or the equivalent age in your jurisdiction).</p>
+<h2>Children's Privacy</h2>
+<p>The App does not knowingly collect personal data from children.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If this policy changes, the updated version is posted on this page with a new "Last updated" date.</p>
 
 <h2>Contact</h2>
-<p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:trim.hoist.6b@icloud.com">trim.hoist.6b@icloud.com</a>.</p>
+<p>If you have any questions about this Privacy Policy, please contact us <a href="mailto:trim.hoist.6b@icloud.com">here</a>.</p>
+
+<p class="footer">© 2026 Foldline</p>
 
 </body>
 </html>
