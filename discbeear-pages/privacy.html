@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiscbeeAR — プライバシーポリシー</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    background: #0E1512; color: rgba(255,255,255,0.95);
+    max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.8;
+  }
+  h1 { font-size: 26px; letter-spacing: 1px; }
+  h2 { margin-top: 34px; font-size: 18px; color: rgba(255,255,255,0.92); }
+  h3 { margin-top: 24px; font-size: 16px; color: rgba(255,255,255,0.9); }
+  p, li { color: rgba(255,255,255,0.78); }
+  a { color: #D8E84A; }
+  .sub { color: rgba(255,255,255,0.52); font-size: 14px; margin-top: -8px; }
+  .nav { margin: 12px 0 28px; }
+  .nav a { margin-right: 16px; }
+  .answer { padding-left: 14px; border-left: 2px solid rgba(216,232,74,0.35); margin: 8px 0 18px; }
+  .last { color: rgba(255,255,255,0.35); font-size: 12px; margin-top: 48px; }
+  .lang { font-size: 13px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+  <div class="lang"><a href="privacy-en.html">English</a></div>
+  <h1>DiscbeeAR — プライバシーポリシー</h1>
+  <div class="nav">
+    <a href="index.html">ホーム</a>
+    <a href="support.html">サポート</a>
+  </div>
+  <p>本ポリシーは、DiscbeeAR（以下「本アプリ」）での情報の取り扱いについて説明します。</p>
+
+  <h2>1. 収集する情報</h2>
+  <p>本アプリは、利用者の個人情報を収集しません。アカウントの登録はなく、氏名・メールアドレス・位置情報などを取得することもありません。投球の記録や設定が開発者のサーバーへ送られることはありません。</p>
+
+  <h2>2. 端末内での処理</h2>
+  <ul>
+    <li><strong>カメラの映像</strong>: AR で投げるとき、ARKit がカメラの映像と端末の姿勢を使って、地面とカメラの向きを認識します。映像は保存せず、端末の外へ送りません。</li>
+    <li><strong>端末の動きと傾き</strong>: 構えている間、端末の動きと傾きを読み取り、振り抜く動きを検出してディスクを飛ばします。</li>
+    <li><strong>振りの記録</strong>: 読み取りの不具合を調べられるよう、振りを読み取ったセンサーの値（端末の傾きと動き）を、直近の数回分だけ端末内に残します。この記録は、「動きを確かめる」の画面からご自身で共有したときにだけ端末の外へ出ます。</li>
+    <li><strong>投球ログと設定</strong>: ディスク、投球日時、計算した初速や軌道、バスケットの高さ、投数、風などの設定を端末内に保存します。投球ログは直近の分だけを保持し、古いものから消えます。計測値は、設定からご自身で CSV として共有できる場合があります。</li>
+  </ul>
+  <p>アプリを削除すると、端末内のログと設定も削除されます。機種変更時などのバックアップは iOS の設定に従います。</p>
+
+  <h2>3. 端末の権限</h2>
+  <ul>
+    <li><strong>カメラ</strong>: 目の前の地面を認識し、投げたディスクをその空間に表示するために使います。許可しなくても、草原・フットボールフィールド・フライトラボ・投げ方レッスンは使えます。</li>
+    <li><strong>モーション（端末の動きと傾き）</strong>: 構えてから手を動かす動きを読み取り、ディスクを投げるために使います。</li>
+  </ul>
+  <p>許可は iPhone の「設定」からいつでも変更できます。</p>
+
+  <h2>4. ネットワーク通信</h2>
+  <p>本アプリが行う通信は、追加ディスクの価格表示・購入・復元のための Apple の App Store との通信だけです。広告、行動分析、トラッキングのための SDK は使用していません。</p>
+
+  <h2>5. アプリ内課金</h2>
+  <p>追加ディスクは、買い切りのアプリ内課金です。購入の手続きと決済は Apple の App Store が行い、開発者がクレジットカード番号などの支払情報を取得することはありません。本アプリは、購入済みのディスクを使えるようにするために、App Store が示す購入の状態を確認します。</p>
+
+  <h2>6. 子どものプライバシー</h2>
+  <p>本アプリは、子どもを含め、どの利用者からも個人情報を収集しません。</p>
+
+  <h2>7. 改定について</h2>
+  <p>本ポリシーの内容を変更する場合は、このページを更新します。</p>
+  <p>最終更新日: 2026 年 12 月 5 日</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p>本ポリシーについてのご質問は<a href="mailto:trim.hoist.6b@icloud.com">こちら</a>までご連絡ください。メールでお送りいただいた内容と返信先は、お問い合わせへの対応にだけ使います。投球ログやカメラの映像が自動で添付されることはありません。お問い合わせのメールの削除を希望する場合も、同じ窓口へご連絡ください。</p>
+
+  <p class="last">© 2026 DiscbeeAR</p>
+</body>
+</html>
