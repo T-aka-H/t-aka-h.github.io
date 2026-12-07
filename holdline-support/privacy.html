@@ -48,6 +48,7 @@
   <li>The App does not collect personal data.</li>
   <li>The App shows no ads and does not track you across other apps or websites.</li>
   <li>The only thing sent to the developer is two anonymous totals, described below.</li>
+  <li>If you sign in to Game Center, your total points are sent to Apple's leaderboard.</li>
 </ul>
 
 <h2>Data stored on your device</h2>
@@ -63,11 +64,15 @@
 <p><strong>What is never sent:</strong> your name, email, device identifiers (IDFA / IDFV), location, which level you played, your times or points.</p>
 <p>No identifier is assigned to your device or to you for this purpose, so these counts cannot be joined into a per-person record. Your IP address is not logged, stored or used. The counts are not shared with any third party, and no advertising or analytics SDK is included in the App.</p>
 
+<h2>Game Center</h2>
+<p>From version 2.0.1, the App has a Game Center leaderboard for total points. After you first solve a level and earn points, the App asks you to sign in to Game Center (a service provided by Apple). If you sign in, the sum of your points is sent to the leaderboard through Apple's GameKit framework, and your Game Center name and score can be seen by other players on that leaderboard. If you do not sign in, nothing is sent and the App works the same.</p>
+<p>The developer does not receive your Game Center identity. Game Center is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
 <h2>Purchases</h2>
 <p>Holdingline Pro and Maker are one-time in-app purchases processed by Apple through the App Store. The developer does not receive your payment details or Apple Account information. Purchases are handled under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
 <h2>Third parties</h2>
-<p>The App contains no third-party SDKs. It uses only Apple's own frameworks (such as SwiftUI and StoreKit) and the developer's own endpoint for the anonymous counts above.</p>
+<p>The App contains no third-party SDKs. It uses only Apple's own frameworks (such as SwiftUI, StoreKit and GameKit) and the developer's own endpoint for the anonymous counts above.</p>
 
 <h2>Children</h2>
 <p>The App does not knowingly collect personal data from anyone, including children.</p>
@@ -93,6 +98,7 @@
   <li>本アプリは個人情報を収集しません。</li>
   <li>広告は表示せず、ほかのアプリやウェブサイトをまたいだ追跡（トラッキング）も行いません。</li>
   <li>開発者に送られるのは、下に書く 2 種類の匿名の回数だけです。</li>
+  <li>Game Center にログインすると、合計点が Apple の順位表に送られます。</li>
 </ul>
 
 <h2>端末に保存する情報</h2>
@@ -108,11 +114,15 @@
 <p><strong>送らないもの:</strong> 名前、メールアドレス、端末の識別子（IDFA / IDFV）、位置情報、遊んだ面、タイムや点。</p>
 <p>この目的で端末や利用者に識別子を付けることはないため、回数を個人ごとの記録につなげることはできません。IP アドレスを記録・保存・利用することもありません。回数を第三者と共有することはなく、本アプリには広告や解析のための外部 SDK は入っていません。</p>
 
+<h2>Game Center</h2>
+<p>バージョン 2.0.1 から、合計点の順位表（Game Center）があります。初めて面を解いて点が付いたときに、Game Center（Apple が提供するサービス）へのログインをお願いします。ログインすると、点の合計が Apple の GameKit を通じて順位表に送られ、Game Center の名前と点が、その順位表でほかのプレイヤーにも見えます。ログインしなければ何も送られず、遊び方も変わりません。</p>
+<p>開発者が Game Center のアカウント情報を受け取ることはありません。Game Center の取り扱いは <a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>に従います。</p>
+
 <h2>購入</h2>
 <p>Holdingline Pro と「つくる」は、App Store を通じて Apple が処理する買い切りのアプリ内課金です。開発者が支払い情報や Apple アカウントの情報を受け取ることはありません。購入の取り扱いは <a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>に従います。</p>
 
 <h2>第三者のサービス</h2>
-<p>本アプリに第三者の SDK は入っていません。使うのは Apple 自身のフレームワーク（SwiftUI、StoreKit など）と、上の匿名の回数を受け取る開発者自身のサーバーだけです。</p>
+<p>本アプリに第三者の SDK は入っていません。使うのは Apple 自身のフレームワーク（SwiftUI、StoreKit、GameKit など）と、上の匿名の回数を受け取る開発者自身のサーバーだけです。</p>
 
 <h2>子どもの利用</h2>
 <p>本アプリは、子どもを含めどなたからも、個人情報を収集しません。</p>
