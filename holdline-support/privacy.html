@@ -5,67 +5,124 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holdingline — Privacy Policy</title>
 <style>
+  :root { --paper: #f3f0ea; --pad: #e6e2d8; --ink: #2b303a; --mute: #8a8780; --accent: #c4703d; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-    background: #0a0710;
-    color: #f0e8d8;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
     max-width: 720px;
     margin: 0 auto;
     padding: 40px 20px 80px;
-    line-height: 1.7;
+    line-height: 1.75;
   }
-  h1 { color: #f0e8d8; }
-  h2 { color: rgba(240,232,216,0.85); margin-top: 28px; }
-  p, li { color: rgba(240,232,216,0.78); }
-  a { color: #6cb8ff; }
-  .last { color: rgba(240,232,216,0.40); font-size: 12px; }
+  h1 { font-size: 30px; font-weight: 500; margin: 0 0 6px; }
+  .underline { width: 100px; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: 16px; }
+  h2 { font-size: 17px; font-weight: 600; margin-top: 30px; padding-bottom: 4px; border-bottom: 1px solid var(--pad); }
+  p, li { color: #4a4e57; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  code { font-size: 14px; }
+  .last { color: var(--mute); font-size: 13px; }
+  .langtoggle { font-size: 14px; margin-bottom: 20px; }
+  .langtoggle a { margin-right: 14px; }
+  hr { border: none; border-top: 1px solid var(--pad); margin: 56px 0 24px; }
 </style>
 </head>
 <body>
 
+<div class="langtoggle">
+  <a href="#en">English</a>
+  <a href="#ja">日本語</a>
+</div>
+
+<section id="en">
 <h1>Holdingline — Privacy Policy</h1>
-<p class="last">Last updated: 2026-08-01 (v1.2.4 — added Anonymous Usage Statistics section)</p>
+<div class="underline"></div>
+<p class="last">Last updated: 2026-12-08 (version 2.0)</p>
 
-<p>This Privacy Policy describes how Holdingline ("the App") handles user information.</p>
+<p>This Privacy Policy describes how Holdingline ("the App") handles information.</p>
 
-<h2>Data Collection</h2>
-<p>The App collects no personal data. Game progress (level, mastery badges, best scores) is stored locally on your device using iOS UserDefaults and never leaves it. The only thing the developer receives is the anonymous usage counts described under "Anonymous Usage Statistics" below.</p>
-
-<h2>Anonymous Usage Statistics</h2>
-<p>To decide which motifs and screens are worth maintaining, the App sends <strong>anonymous usage counts</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare). What is counted, all as <strong>totals (aggregates) only</strong>: how many times the app is opened, a game is started, a game-over is reached, a wave is advanced, the collection or leaderboard screen is opened, and an interstitial ad is requested.</p>
-<p><strong>What is sent (only this):</strong> a fixed, predefined event name plus the app version number. Nothing else.</p>
-<p><strong>What is never sent:</strong> no name, email, device identifier (IDFA / IDFV), advertising ID, location, scores, or which motif you played.</p>
-<p><strong>No individual can be identified or tracked through these counts:</strong> the App assigns <strong>no persistent identifier</strong> to a device or user for this purpose (no device ID, no session ID). All that is stored is "how many times, in total, something happened" — there is no key to join these counts on, so they cannot become a per-player log or profile. Your IP address is not logged, stored, or used.</p>
-<p><strong>These counts are separate from advertising.</strong> They go only to the developer's own server and are <strong>never combined with anything Google AdMob collects</strong>, nor shared with Google, Firebase, Meta, or any other third party. The ATT prompt described below concerns AdMob only; these anonymous counts do not depend on your answer to it and are not tracking under ATT.</p>
-<p>Starting from v1.1.0, the App displays advertisements via Google AdMob. Google AdMob may collect device identifiers (e.g., IDFA when granted via App Tracking Transparency, or anonymous identifiers when not granted) to serve and attribute ads. Please see "Advertising (AdMob)" below for details.</p>
-
-<h2>Advertising (AdMob, v1.1.0+)</h2>
-<p>The App uses <strong>Google AdMob</strong> to display interstitial ads (full-screen ads shown between game sessions, at a low frequency).</p>
-<p>To respect Apple's App Tracking Transparency (ATT) framework, the App will ask for your permission before tracking activity across other companies' apps and websites. You can <strong>decline</strong> this prompt and the App will function exactly the same — only ads will be less personalized.</p>
-<p>Google AdMob's privacy practices, including details on data collection and EU/US user rights (GDPR/CCPA), are documented at: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
-<p>The App enforces a <strong>maximum content rating of "Parental Guidance" (PG)</strong> at the SDK level, blocking sexual content, dating, gambling, alcohol/tobacco promotion, and similar categories from appearing as ads. We additionally block sensitive ad categories on the AdMob console.</p>
-
-<h2>Game Center</h2>
-<p>If you choose to sign in to Game Center (a service provided by Apple), the App submits your game scores to Apple's leaderboards. Score submission is handled entirely by Apple's GameKit framework. The developer does not have access to your Game Center identity or scores beyond what is publicly visible on the leaderboard.</p>
-
-<p>Game Center is governed by Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-<h2>Local Storage</h2>
-<p>The App stores progress data (level, mastery badges, best scores) locally on your device using iOS UserDefaults. This data never leaves your device.</p>
-
-<h2>Third Parties</h2>
-<p>The App integrates with the following third-party services:</p>
+<h2>Summary</h2>
 <ul>
-<li><strong>Google AdMob</strong> (from v1.1.0) — interstitial advertising. PG-rated content only. See "Advertising" section above.</li>
-<li>Apple's own frameworks (SpriteKit, Core Haptics, GameKit, AVFoundation, App Tracking Transparency) — these are not third parties.</li>
-<li>The developer's own endpoint (<code>collect.appline.app</code>) for the anonymous counts described above — not a third party, and no advertising or analytics SDK is involved.</li>
+  <li>The App does not collect personal data.</li>
+  <li>The App shows no ads and does not track you across other apps or websites.</li>
+  <li>The only thing sent to the developer is two anonymous totals, described below.</li>
 </ul>
 
+<h2>Data stored on your device</h2>
+<p>Your best times, points, favorites, view-aid settings and the puzzles you make are stored only on your device (iOS UserDefaults). They are not sent anywhere. Deleting the App removes them.</p>
+
+<h2>Anonymous usage counts</h2>
+<p>To understand how often the App is used, it sends <strong>anonymous counts</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare). Only two things are counted, as totals:</p>
+<ul>
+  <li>the App was opened</li>
+  <li>a level was opened</li>
+</ul>
+<p><strong>What is sent:</strong> a fixed event name, the app name and the app version number. Nothing else.</p>
+<p><strong>What is never sent:</strong> your name, email, device identifiers (IDFA / IDFV), location, which level you played, your times or points.</p>
+<p>No identifier is assigned to your device or to you for this purpose, so these counts cannot be joined into a per-person record. Your IP address is not logged, stored or used. The counts are not shared with any third party, and no advertising or analytics SDK is included in the App.</p>
+
+<h2>Purchases</h2>
+<p>Holdingline Pro and Maker are one-time in-app purchases processed by Apple through the App Store. The developer does not receive your payment details or Apple Account information. Purchases are handled under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+<h2>Third parties</h2>
+<p>The App contains no third-party SDKs. It uses only Apple's own frameworks (such as SwiftUI and StoreKit) and the developer's own endpoint for the anonymous counts above.</p>
+
 <h2>Children</h2>
-<p>The App is suitable for ages 9 and up. It does not knowingly collect data from children under 13 (or the equivalent age in your jurisdiction).</p>
+<p>The App does not knowingly collect personal data from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 
 <h2>Contact</h2>
 <p>If you have any questions about this Privacy Policy, please contact us <a href="mailto:trim.hoist.6b@icloud.com">here</a>.</p>
+</section>
+
+<hr>
+
+<section id="ja">
+<h1>Holdingline プライバシーポリシー</h1>
+<div class="underline"></div>
+<p class="last">最終更新日: 2026-12-08（バージョン 2.0）</p>
+
+<p>本ポリシーは、Holdingline（以下「本アプリ」）における情報の取り扱いを説明するものです。</p>
+
+<h2>まとめ</h2>
+<ul>
+  <li>本アプリは個人情報を収集しません。</li>
+  <li>広告は表示せず、ほかのアプリやウェブサイトをまたいだ追跡（トラッキング）も行いません。</li>
+  <li>開発者に送られるのは、下に書く 2 種類の匿名の回数だけです。</li>
+</ul>
+
+<h2>端末に保存する情報</h2>
+<p>ベストタイム・点・お気に入り・見え方の補助の設定・自分でつくった問題は、お使いの端末の中（iOS の UserDefaults）だけに保存し、外部には送りません。アプリを削除すると消えます。</p>
+
+<h2>匿名の利用回数</h2>
+<p>どのくらい使われているかを知るため、開発者が運営するサーバー（<code>collect.appline.app</code>、Cloudflare 上）に<strong>匿名の回数</strong>を送ります。数えるのは次の 2 つの合計だけです。</p>
+<ul>
+  <li>アプリを開いた</li>
+  <li>面を開いた</li>
+</ul>
+<p><strong>送る内容:</strong> 決まった出来事の名前・アプリ名・アプリのバージョン番号だけです。</p>
+<p><strong>送らないもの:</strong> 名前、メールアドレス、端末の識別子（IDFA / IDFV）、位置情報、遊んだ面、タイムや点。</p>
+<p>この目的で端末や利用者に識別子を付けることはないため、回数を個人ごとの記録につなげることはできません。IP アドレスを記録・保存・利用することもありません。回数を第三者と共有することはなく、本アプリには広告や解析のための外部 SDK は入っていません。</p>
+
+<h2>購入</h2>
+<p>Holdingline Pro と「つくる」は、App Store を通じて Apple が処理する買い切りのアプリ内課金です。開発者が支払い情報や Apple アカウントの情報を受け取ることはありません。購入の取り扱いは <a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>に従います。</p>
+
+<h2>第三者のサービス</h2>
+<p>本アプリに第三者の SDK は入っていません。使うのは Apple 自身のフレームワーク（SwiftUI、StoreKit など）と、上の匿名の回数を受け取る開発者自身のサーバーだけです。</p>
+
+<h2>子どもの利用</h2>
+<p>本アプリは、子どもを含めどなたからも、個人情報を収集しません。</p>
+
+<h2>本ポリシーの変更</h2>
+<p>本ポリシーを変更した場合は、このページに新しい日付とともに掲載します。</p>
+
+<h2>お問い合わせ</h2>
+<p>本ポリシーについてのご質問は<a href="mailto:trim.hoist.6b@icloud.com">こちら</a>へお送りください。</p>
+</section>
 
 </body>
 </html>
