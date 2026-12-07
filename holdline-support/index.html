@@ -5,74 +5,62 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holdingline — Support</title>
 <style>
+  :root {
+    --paper: #f3f0ea;
+    --pad: #e6e2d8;
+    --ink: #2b303a;
+    --mute: #8a8780;
+    --accent: #c4703d;
+  }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-    background: #0a0710;
-    color: #f0e8d8;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
     max-width: 720px;
     margin: 0 auto;
     padding: 40px 20px 80px;
-    line-height: 1.7;
+    line-height: 1.75;
   }
   h1 {
-    font-size: 56px;
-    letter-spacing: 4px;
-    background: linear-gradient(90deg, #ff1e91 0%, #2878ff 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    margin-bottom: 4px;
+    font-size: 48px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0 0 6px;
   }
   .underline {
-    width: 240px;
-    height: 4px;
+    width: 120px;
+    height: 3px;
     border-radius: 2px;
-    background: linear-gradient(90deg, #ff1e91 0%, #2878ff 100%);
-    margin-bottom: 28px;
+    background: var(--accent);
+    margin-bottom: 20px;
   }
-  .tag {
-    color: rgba(240, 232, 216, 0.55);
-    font-size: 14px;
-    margin-bottom: 36px;
-  }
-  h2 {
-    font-size: 22px;
-    margin-top: 36px;
-    color: #f0e8d8;
-  }
+  .tag { color: var(--mute); font-size: 15px; margin-bottom: 28px; }
+  h2 { font-size: 22px; font-weight: 600; margin-top: 36px; }
   h3 {
     font-size: 16px;
-    color: rgba(240, 232, 216, 0.85);
-    margin-top: 24px;
+    font-weight: 600;
+    margin-top: 28px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--pad);
   }
-  p, li { color: rgba(240, 232, 216, 0.78); }
+  p, li { color: #4a4e57; }
   ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
-  a { color: #6cb8ff; }
-  .langtoggle {
-    margin-top: 8px;
-    margin-bottom: 24px;
-    font-size: 13px;
-    color: rgba(240, 232, 216, 0.55);
-  }
-  .langtoggle a { margin-right: 12px; }
-  hr {
-    border: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.10);
-    margin: 48px 0 24px;
-  }
-  footer {
-    margin-top: 60px;
-    color: rgba(240, 232, 216, 0.40);
-    font-size: 12px;
-  }
+  a { color: var(--accent); }
+  .langtoggle { font-size: 14px; margin-bottom: 24px; }
+  .langtoggle a { margin-right: 14px; }
+  table { border-collapse: collapse; margin: 8px 0; }
+  td { padding: 3px 18px 3px 0; color: #4a4e57; }
+  td.x { color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+  hr { border: none; border-top: 1px solid var(--pad); margin: 56px 0 24px; }
+  footer { margin-top: 60px; color: var(--mute); font-size: 12px; }
 </style>
 </head>
 <body>
 
 <h1>Holdingline</h1>
 <div class="underline"></div>
-<div class="tag">Hold the line. Release at the edge.</div>
+<div class="tag">Time moves only while you hold. / 押しているあいだだけ、時間が進む。</div>
 
 <div class="langtoggle">
   <a href="#en">English</a>
@@ -80,31 +68,52 @@
 </div>
 
 <section id="en">
-<h2>Support &amp; FAQ (English)</h2>
+<h2>Support &amp; FAQ</h2>
+
+<p>Holdingline is a puzzle about routes. Place arrows to steer the pieces, then hold the bar at the bottom of the screen to let time run. Let go and everything stops.</p>
 
 <h3>How to play</h3>
 <ul>
-  <li>Tap and hold the screen.</li>
-  <li>The gauge fills automatically.</li>
-  <li>Release before it reaches the BURST line.</li>
-  <li>The closer you release to the line, the higher your score (up to x10).</li>
+  <li>Hold the bar at the bottom. Time moves only while you hold it.</li>
+  <li>Tap an empty square to place an arrow. Each tap turns it: up → right → down → left, and the next tap removes it. Arrows can be placed only at the start (step 0).</li>
+  <li>A piece turns when it lands on an arrow, and bounces back off walls and the edge of the board.</li>
+  <li>If two pieces collide, or a piece is blocked in front and behind, the attempt ends. Rewind and try again.</li>
+  <li>Pass the moment when every piece is on a goal at the same time, and you clear the level.</li>
 </ul>
 
-<h3>What do SAFE / GOOD / PERFECT mean?</h3>
-<p>The gauge has three zones — SAFE (early release, x1), GOOD (middle, x2–x5), and PERFECT (right at the edge, x10). The PERFECT zone position is randomized every round, so you can't memorize the timing.</p>
+<h3>How do I go back in time?</h3>
+<p>Drag left on the hold bar to wind time back to any earlier point. Your arrows stay in place. Wind back all the way to step 0 to change them.</p>
+<p>The "Rewind" button goes back to the start and also clears the arrows.</p>
 
-<h3>Why does the gauge fill faster over time?</h3>
-<p>Every 3 successful releases triggers the next WAVE, which speeds up the gauge. By WAVE 8 the gauge fills in less than half a second — pure reflex territory.</p>
+<h3>What does the line on the bar mean?</h3>
+<p>The whole bar is the level's step limit, with one tick per step. The red line at the right end is the limit ("Up to 12 steps", for example). If the pieces are not all in place by then, time runs out.</p>
 
-<h3>Game Center / Leaderboards</h3>
-<p>Holdingline supports Daily Best (resets daily) and Total Best (all-time) leaderboards via Game Center. Tap the trophy icon at the top right of the title screen.</p>
+<h3>How are points decided?</h3>
+<p>Points are set the first time you solve a level. Fewer view aids (lightbulb button on the game screen) give more points:</p>
+<table>
+  <tr><td>Path ahead: Off</td><td class="x">×1.0</td></tr>
+  <tr><td>Path ahead: Next 2 steps</td><td class="x">×0.8</td></tr>
+  <tr><td>Path ahead: All</td><td class="x">×0.5</td></tr>
+  <tr><td>Collision mark: On</td><td class="x">×0.9</td></tr>
+</table>
+<p>Solving quickly adds a little extra. A level solved after viewing the answer earns no points. Solving it again can improve only your best time.</p>
 
-<h3>I'm not feeling any vibration</h3>
-<p>Holdingline relies heavily on Core Haptics. Make sure System Haptics is enabled in iOS Settings → Sounds &amp; Haptics. Older iPhones (before iPhone 8) don't support Core Haptics.</p>
+<h3>Can I see the tutorial again?</h3>
+<p>The tutorial appears the first time you open the app. You can read the rules any time from the (i) button on the game screen.</p>
 
-<h3>Do you collect any personal data?</h3>
-<p>Holdingline itself does not collect personal data on developer servers. Game progress is stored locally on your device.</p>
-<p>From v1.1.0 onwards, Holdingline displays interstitial ads via Google AdMob (about every 3 game-overs). Google AdMob may collect device identifiers (IDFA when granted via App Tracking Transparency, or anonymous identifiers when declined) to serve and attribute ads. Ads are filtered to PG content rating with sensitive categories blocked. See the <a href="./privacy.html">Privacy Policy</a> for full details.</p>
+<h3>What is free, and what can I buy?</h3>
+<ul>
+  <li>Levels 1–25 (Intro and Easy) are free.</li>
+  <li><strong>Holdingline Pro</strong> (one-time purchase): levels 26–100 (Medium, Hard and Expert).</li>
+  <li><strong>Maker</strong> (one-time purchase, sold separately from Pro): place pieces, goals and walls to make your own puzzles. A puzzle is saved once you have solved it yourself.</li>
+</ul>
+<p>There is no subscription. To restore a purchase on a new device, open the purchase screen and tap "Restore" at the top right.</p>
+
+<h3>Where are my records kept?</h3>
+<p>Best times, points and your own puzzles are stored on your device only. Deleting the app removes them. Purchases can be restored as described above.</p>
+
+<h3>Ads and personal data</h3>
+<p>Holdingline shows no ads and does not collect personal data. The developer receives only anonymous usage counts. See the <a href="./privacy.html">Privacy Policy</a> for details.</p>
 
 <h3>Contact</h3>
 <p>For bug reports or feedback, please contact us <a href="mailto:trim.hoist.6b@icloud.com">here</a>.</p>
@@ -113,38 +122,59 @@
 <hr>
 
 <section id="ja">
-<h2>サポート &amp; よくある質問（日本語）</h2>
+<h2>サポート・よくある質問</h2>
+
+<p>Holdingline は、矢印を置いて駒の道をつくるパズルです。画面の下の帯を押すと時間が進み、はなすと止まります。</p>
 
 <h3>遊び方</h3>
 <ul>
-  <li>画面を押し続けます。</li>
-  <li>ゲージが自動的に溜まっていきます。</li>
-  <li>BURST ラインに達する前に指を離してください。</li>
-  <li>ラインに近いほど高スコア（最大 x10）になります。</li>
+  <li>画面の下の帯を押しているあいだだけ、時間が進みます。</li>
+  <li>空いたマスをタップすると矢印が置けます。タップするたびに 上 → 右 → 下 → 左 と向きが変わり、その次で消えます。矢印を置けるのは最初（0 手目）だけです。</li>
+  <li>駒は矢印に乗ると向きを変え、壁と盤の端では跳ね返ります。</li>
+  <li>駒どうしがぶつかったり、前も後ろもふさがれて動けなくなったりすると、やり直しです。</li>
+  <li>全部の駒が同時にゴールに乗った瞬間を通れば、クリアです。</li>
 </ul>
 
-<h3>SAFE / GOOD / PERFECT の意味は？</h3>
-<p>ゲージには 3 つのゾーンがあります — SAFE（早めに離す、x1）、GOOD（真ん中、x2〜x5）、PERFECT（縁ぎりぎり、x10）。PERFECT ゾーンの位置は毎ラウンドランダムなので、暗記は効きません。</p>
+<h3>時間を戻すには？</h3>
+<p>押す帯を左へなぞると、好きなところまで時間が戻ります。置いた矢印はそのまま残ります。矢印を置き直したいときは、0 手目まで戻してください。</p>
+<p>「巻き戻す」ボタンは最初に戻り、矢印も外します。</p>
 
-<h3>ゲージが時間と共に速くなるのはなぜ？</h3>
-<p>3 回連続で成功するごとに次の WAVE に進み、ゲージの充填速度が上がります。WAVE 8 になるとゲージが 0.5 秒以内に満タンになる、純粋な反射神経の世界に。</p>
+<h3>帯の線は何を表していますか？</h3>
+<p>帯の端から端までが、その面の手数の上限です（目盛り 1 つが 1 手）。右端の赤い線が上限で、帯の右上に「12 手まで」のように表示されます。それまでにそろわないと時間切れです。</p>
 
-<h3>Game Center / リーダーボード</h3>
-<p>Holdingline は Daily ベスト（毎日リセット）と総合ベスト（全期間）の 2 種類のリーダーボードに対応。タイトル画面右上のトロフィーアイコンから確認できます。</p>
+<h3>点はどう決まりますか？</h3>
+<p>点は、その面を初めて解いたときに決まります。見え方の補助（ゲーム画面の電球のボタン）が少ないほど高くなります。</p>
+<table>
+  <tr><td>これからの道：なし</td><td class="x">×1.0</td></tr>
+  <tr><td>これからの道：次の 2 マス</td><td class="x">×0.8</td></tr>
+  <tr><td>これからの道：全部</td><td class="x">×0.5</td></tr>
+  <tr><td>ぶつかる印：出す</td><td class="x">×0.9</td></tr>
+</table>
+<p>速く解くと少し上乗せされます。答えを見て解いた面は点なしです。解き直しで伸ばせるのはベストタイムだけです。</p>
 
-<h3>振動が来ません</h3>
-<p>Holdingline は Core Haptics をフル活用しています。iOS の「設定」→「サウンドと触覚」→「システムの触覚」が ON になっているか確認してください。iPhone 8 より前の機種は Core Haptics に対応していません。</p>
+<h3>遊び方の説明をもう一度見たい</h3>
+<p>説明は初めてアプリを開いたときに出ます。ルールは、ゲーム画面の ⓘ ボタンからいつでも読めます。</p>
 
-<h3>個人情報を収集していますか？</h3>
-<p>Holdingline 自体は開発者サーバーに個人情報を収集しません。ゲーム進捗はすべてデバイス上にローカル保存されます。</p>
-<p>v1.1.0 以降は Google AdMob 経由でインタースティシャル広告（約 3 ゲームオーバーごとに 1 回）を表示します。AdMob は広告配信・効果測定のためにデバイス識別子（ATT 同意時は IDFA、拒否時は匿名 ID）を取得することがあります。広告は PG コンテンツ制限 + 8 カテゴリのブロックでフィルタしています。詳細は <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。</p>
+<h3>無料の範囲と購入できるもの</h3>
+<ul>
+  <li>入門・初級の 1〜25 面は無料です。</li>
+  <li><strong>Holdingline Pro</strong>（買い切り）：中級・上級・達人の 26〜100 面。</li>
+  <li><strong>つくる</strong>（買い切り・Pro とは別売り）：駒・ゴール・壁を置いて、自分の問題をつくれます。自分で解けた形だけが保存されます。</li>
+</ul>
+<p>定期的な支払いはありません。機種変更などで購入を戻すときは、購入画面の右上の「購入を復元」を押してください。</p>
+
+<h3>記録はどこに保存されますか？</h3>
+<p>ベストタイム・点・自分でつくった問題は、お使いの端末の中だけに保存されます。アプリを削除すると消えます。購入は上の方法で復元できます。</p>
+
+<h3>広告と個人情報</h3>
+<p>Holdingline に広告はなく、個人情報も集めません。開発者が受け取るのは、匿名の利用回数だけです。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 
 <h3>お問い合わせ</h3>
-<p>不具合報告・フィードバックは<a href="mailto:trim.hoist.6b@icloud.com">こちらまで</a>お願いします。</p>
+<p>不具合の報告やご意見は<a href="mailto:trim.hoist.6b@icloud.com">こちら</a>へお送りください。</p>
 </section>
 
 <footer>
-  © 2026 Holdingline 1.1.
+  © 2026 Holdingline
 </footer>
 
 </body>
