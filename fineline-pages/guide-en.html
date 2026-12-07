@@ -242,6 +242,14 @@ dialog::backdrop{background:rgba(10,18,34,.6)}
   .print-content{display:block}
   .print-step{break-inside:avoid;border-bottom:1px solid #ccc;padding:8px 0}
 }
+/* 3 ways to make a pattern */
+.way-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.way-card{display:grid;grid-template-columns:1fr;gap:16px;align-content:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.way-card img{justify-self:center;width:auto;height:min(380px,70vw);max-width:100%;aspect-ratio:402/874;object-fit:cover;border-radius:18px;border:5px solid #17294B;background:#17294B}
+.way-card h3{margin:4px 0 8px;font-size:1.15rem}
+.way-card p{margin:0 0 12px;color:var(--muted)}
+.way-card .way-tag{display:inline-block;margin:0;color:#FF7626;font-weight:800;letter-spacing:.08em;font-size:.8rem;text-transform:uppercase}
+@media print{.way-grid{display:none}}
 </style>
 </head>
 <body>
@@ -262,6 +270,15 @@ dialog::backdrop{background:rgba(10,18,34,.6)}
       <figure class="hero-figure"><img id="hero-image" width="900" height="900" alt="Seigaiha and hexagon patterns made with Fineline"><img class="hero-phone" id="hero-phone" width="402" height="874" alt="The Studio screen in Fineline"><figcaption>Shapes on the left, symmetry on the right, color and repeat at the bottom. Studio makes patterns with these three areas.</figcaption></figure>
     </section>
     <div class="intro-strip"><div><p>If you come across a word you don&#x27;t know, you&#x27;ll find it under “Words” at the bottom of the page.</p><button id="resume" class="text-button" hidden>Continue where you left off</button></div></div>
+
+    <section class="section" id="ways" aria-labelledby="ways-title">
+      <div class="section-heading"><div><p class="eyebrow">Three ways to make a pattern</p><h2 id="ways-title">Build it, roll it, or draw it.</h2></div><p>Fineline has three ways in. Wherever you start, you can finish in Studio and export from there.</p></div>
+      <div class="way-grid">
+        <article class="way-card"><img data-shot="studio" width="402" height="874" alt="The Studio screen"><div><p class="way-tag">Studio</p><h3>Pick a shape and a symmetry, and build it up</h3><p>Shapes in the left column, the arrangement (symmetry) in the right, color and size at the bottom. One shape becomes a pattern that fills the screen.</p><button class="button quiet" data-goal="first">See the steps</button></div></article>
+        <article class="way-card"><img data-shot="shuffle" width="402" height="874" alt="The Shuffle screen, filled with a pattern of hexagons and circles"><div><p class="way-tag">Shuffle</p><h3>A new pattern with every tap</h3><p>Shuffle mixes the 17 symmetries and the palettes for you, so you meet colors and shapes you would never have picked. Save the ones you like, or tap Open in Studio to finish them.</p><button class="button quiet" data-goal="shuffle">See the steps</button></div></article>
+        <article class="way-card"><img data-shot="draw" width="402" height="874" alt="The Draw screen, where hand-drawn lines repeat into a pattern"><div><p class="way-tag">Draw</p><h3>Draw a line and watch it repeat</h3><p>Whatever you draw inside the cell is rotated and mirrored on the spot into a pattern. Each line can have its own color and width, and a helper straightens your lines.</p><button class="button quiet" data-goal="draw">See the steps</button></div></article>
+      </div>
+    </section>
 
     <section class="section" id="goals" aria-labelledby="goals-title">
       <div class="section-heading"><div><p class="eyebrow">What to do</p><h2 id="goals-title">What would you like to do?</h2></div><p>Pick a card and the steps appear below. You don&#x27;t need to read from the top.</p></div>
@@ -673,6 +690,7 @@ dialog::backdrop{background:rgba(10,18,34,.6)}
 
   $('hero-image').src = GUIDE.images.hero;
   $('hero-phone').src = GUIDE.images.studio;
+  document.querySelectorAll('img[data-shot]').forEach(img => { img.src = GUIDE.images[img.dataset.shot]; });
   $('resume').hidden = !hadProgress;
   const fromHash = applyHash();
   renderGuide(); renderFilters(); renderReference(); renderFAQ(); drawSym(); drawSize(); drawUse();
