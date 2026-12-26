@@ -17,7 +17,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: November 12, 2026</p>
+  <p class="muted">Last updated: December 26, 2026</p>
 
   <p>Way Off: Distance Game ("the App"), including its Apple Watch app, respects your privacy. This policy explains what data the App handles.</p>
   <p class="ja">Way Off: Distance Game（Apple Watch アプリを含む。以下「本アプリ」）は、ユーザーのプライバシーを尊重します。本ポリシーでは、本アプリが取り扱うデータについて説明します。</p>
@@ -33,12 +33,12 @@
   <p class="ja">本アプリにアカウント機能はなく、個人情報を収集しません。すべてのゲーム記録（距離推測、誤差率、ストリーク）はデバイス上にローカル保存されます。端末外に出るのは、下記のGame Centerを除けば、第2節に記載する匿名の利用統計（識別子を持たないイベント回数）だけです。</p>
 
   <h2>2. Anonymous Usage Statistics / 匿名の利用統計</h2>
-  <p>To make the App better, it sends <strong>anonymous usage counts</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare). What is counted, all as <strong>totals (aggregates) only</strong>: how many times the app is launched, a round is started, a distance is answered, the daily challenge is cleared, and the leaderboard screen is opened.</p>
+  <p>To make the App better, it sends <strong>anonymous usage counts</strong> to a server operated by the developer (<code>collect.appline.app</code>, on Cloudflare). What is counted, all as <strong>totals (aggregates) only</strong>: how many times the app is launched, a round is started (and in which area), a distance is answered, the Daily is finished, a result is shared, the daily reminder is turned on, and screens such as the leaderboards, the Atlas, My Places, Review, Insights and the purchase screen are opened, and how many times a purchase is started or completed.</p>
   <p><strong>What is sent (only this):</strong> a fixed, predefined event name plus the app version number. Nothing else.</p>
   <p><strong>What is never sent:</strong> no name, email, account information, device identifier (IDFA / IDFV), advertising ID, location, game scores or guesses, or any other information that could identify a person.</p>
   <p><strong>No individual can be identified or tracked:</strong> the App assigns <strong>no persistent identifier</strong> to a device or user (no device ID, no session ID). All that is stored is "how many times, in total, something happened" — there is no key to join these counts on, which makes it structurally impossible to identify a specific player, follow the same person over time, or build a profile.</p>
   <p><strong>Where it goes:</strong> only to the developer's own server. It is never shared with any third party such as Google, Firebase, or Meta. Your IP address is not logged, stored, or used, and is never associated with the anonymous counts above.</p>
-  <p class="ja">アプリ改善のため、開発者が運用するサーバー（Cloudflare 上の <code>collect.appline.app</code>）に<strong>匿名の利用回数</strong>を送信します。数えているのは、起動回数、ラウンドの開始回数、距離を回答した回数、デイリーチャレンジのクリア回数、リーダーボード画面を開いた回数で、いずれも<strong>合計値のみ</strong>です。</p>
+  <p class="ja">アプリ改善のため、開発者が運用するサーバー（Cloudflare 上の <code>collect.appline.app</code>）に<strong>匿名の利用回数</strong>を送信します。数えているのは、起動回数、ラウンドの開始回数（どのエリアで始めたか）、距離を回答した回数、デイリーを終えた回数、結果を共有した回数、デイリーのお知らせをオンにした回数、ランキング・アトラス・マイ地点・復習・分析・購入画面などを開いた回数、購入を始めた回数と完了した回数で、いずれも<strong>合計値のみ</strong>です。</p>
   <p class="ja"><strong>送信するもの（これだけ）:</strong> あらかじめ決められた固定のイベント名と、アプリのバージョン番号のみです。</p>
   <p class="ja"><strong>送信しないもの:</strong> 氏名・メールアドレス・アカウント情報・端末識別子（IDFA / IDFV）・広告ID・位置情報・スコアや推測値、その他個人を特定しうる情報は一切送信しません。</p>
   <p class="ja"><strong>個人の識別・追跡はできません:</strong> 本アプリは端末やユーザーに<strong>永続的な識別子を一切割り当てません</strong>（端末ID・セッションIDなし）。保存されるのは「何回起きたかの合計」だけで、それらを結び付ける鍵が存在しないため、特定のプレイヤーを識別すること・同一人物を追跡すること・プロファイルを作ることは構造上不可能です。</p>
@@ -59,6 +59,14 @@
   <h2>4. Data Storage / データ保存</h2>
   <p>Game records and preferences are stored locally on your device. The iPhone/iPad app and the Apple Watch app each keep their own records; when you play on Apple Watch, only your score is passed to the iPhone app so that it can be submitted to Game Center.</p>
   <p class="ja">ゲーム記録と設定は、デバイス上にローカル保存されます。iPhone・iPad のアプリと Apple Watch のアプリはそれぞれ自分の記録を持ち、Apple Watch で遊んだときは、Game Center に送るためにスコアだけを iPhone のアプリへ渡します。</p>
+
+  <h2>4a. Notifications and Sharing / お知らせと共有</h2>
+  <p><strong>Daily reminder:</strong> if you turn it on, the App schedules one notification a day <strong>on your device</strong> (a local notification). No push notification service is used, no device token is created or sent, and the developer cannot send you messages. It is off until you turn it on, and you can turn it off in the App or in the Settings app.</p>
+  <p><strong>Sharing a result:</strong> when you tap Share, the App prepares a short text (the question number, your score, coloured squares and the App Store link; for a single Free Play result, your error percentage) and hands it to the iOS share sheet. The App itself sends it nowhere; it goes only where you choose to send it.</p>
+  <p><strong>Review and Insights:</strong> these are calculated on your device from the answers stored in your Distance Atlas. Nothing is sent to the developer.</p>
+  <p class="ja"><strong>デイリーのお知らせ:</strong> オンにすると、本アプリは 1 日 1 回のお知らせを<strong>端末の中で</strong>予約します（ローカル通知）。プッシュ通知のサービスは使わず、端末のトークンを作ることも送ることもなく、開発者からメッセージを送ることはできません。オンにするまでは届かず、アプリ内または「設定」アプリでいつでもオフにできます。</p>
+  <p class="ja"><strong>結果の共有:</strong> 共有を押すと、本アプリは短い文（問題番号・点・色のマス目・App Store のリンク。フリープレイ 1 問の結果では誤差の割合）を作って iOS の共有シートに渡します。本アプリ自身がどこかへ送ることはなく、あなたが選んだ送り先にだけ渡ります。</p>
+  <p class="ja"><strong>苦手を復習・くわしい分析:</strong> どちらも、距離アトラスに残っている回答から端末の中で計算します。開発者には何も送信されません。</p>
 
   <h2>5. My Places and Maps / マイ地点と地図</h2>
   <p>With My Places you can register your own places (for example your home town or a favourite spot) and play with them. The App does <strong>not</strong> use your current location and never asks for location permission; you choose a place by searching for it or by tapping the map.</p>
