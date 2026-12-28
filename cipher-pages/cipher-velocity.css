@@ -1,0 +1,222 @@
+/* Original envelope art. Discreet moving cipher texture, light, and repeatable title typography. */
+.game-intro .cinematic-hero {--camera-origin:74% 31%;}
+.game-intro .motion-hero::before {
+  transform-origin:var(--camera-origin);transform:scale(1.055);animation:none;
+}
+.game-intro .hero-atmosphere,.game-intro .scene-atmosphere {
+  position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+}
+.game-intro .hero-atmosphere {
+  -webkit-mask-image:linear-gradient(90deg,transparent 9%,#000 42%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 9%,#000 42%,#000 100%);
+}
+.game-intro .hero-atmosphere::before,.game-intro .hero-atmosphere::after,
+.game-intro .scene-atmosphere::before,.game-intro .scene-atmosphere::after {
+  content:"";position:absolute;pointer-events:none;
+}
+.game-intro .hero-atmosphere::before {
+  inset:-40% -45%;
+  background:linear-gradient(112deg,transparent 37%,#f7c58e08 42%,#f7d7a73b 48%,#fff5db17 51%,transparent 59%);
+  transform:translateX(-57%);opacity:0;
+}
+.game-intro .hero-atmosphere::after {
+  inset:-20%;
+  background:radial-gradient(ellipse at 73% 42%,#f5411b2e 0%,#c52b1711 22%,transparent 57%);
+  transform:translate(13%,-7%);opacity:.35;
+}
+/* A vertical cipher downpour: low-contrast upright glyphs, no sideways text. */
+.game-intro .cipher-stream {
+  position:absolute;left:var(--x);top:0;height:100%;width:1.5em;
+  font:600 clamp(12px,1.12vw,16px)/1.12 ui-monospace,Menlo,Consolas,monospace;
+  color:var(--tint,#f8dfba);opacity:var(--idle,.10);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 13%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 13%,#000 78%,transparent 100%);
+  overflow:hidden;
+}
+.game-intro .cipher-track {
+  display:flex;flex-direction:column;align-items:center;width:100%;
+  transform:translate3d(0,-10%,0);
+}
+.game-intro .cipher-run {
+  display:block;flex:none;writing-mode:vertical-rl;text-orientation:upright;
+  white-space:nowrap;letter-spacing:.22em;line-height:1.12;
+  text-shadow:0 0 6px #83572328;
+}
+.game-intro .scene-atmosphere::before {
+  inset:-25% -60%;
+  background:linear-gradient(112deg,transparent 42%,#dba25e03 44%,#e8b97622 49%,#f54a3014 51%,transparent 57%);
+  transform:translateX(65%);opacity:0;
+}
+.game-intro .analyst .scene-atmosphere::before {
+  background:linear-gradient(112deg,transparent 41%,#d632202b 48%,#f17c3830 50%,transparent 58%);
+}
+.game-intro .scene-atmosphere::after {
+  width:42%;height:1px;bottom:15%;right:-42%;
+  background:linear-gradient(90deg,transparent,#b94b2e70,transparent);
+  transform:translateX(0) rotate(-24deg);opacity:0;
+}
+.game-intro .hero-inner {position:relative;z-index:0;}
+.game-intro .hero-word {display:block;white-space:nowrap;}
+.game-intro .hero-word .title-letter {
+  display:inline-block;font-style:normal;transform-origin:center 80%;
+}
+.game-intro .motion-hero h1 > .hero-word {animation:none;}
+.game-intro .lie-emphasis {color:#ff8876;font-weight:850;}
+.game-intro .decoded .score-highlight {position:relative;display:inline-block;}
+.game-intro .decoded .score-highlight::after {
+  content:"";position:absolute;height:2px;left:0;right:0;bottom:-2px;
+  background:var(--pin);transform:scaleX(1);transform-origin:left;
+}
+/* Preserve word breaks, punctuation, accessible heading names, and stationary layout. */
+.game-intro .scroll-title-unit {display:inline-block;white-space:nowrap;}
+.game-intro .scroll-title-glyph {display:inline-block;transform-origin:center 80%;}
+@media(prefers-reduced-motion:no-preference) {
+  /* One short entrance per visit to the hero. No uninterruptible infinite animation. */
+  .game-intro .motion-hero::before {animation:velocity-arrival 1130ms cubic-bezier(.13,.76,.22,1) both;}
+  .game-intro .motion-hero.atmosphere-managed::before {animation:none;}
+  .game-intro .motion-hero.atmosphere-active::before {animation:velocity-camera-episode 4.65s ease-in-out both;}
+  .game-intro .motion-hero.atmosphere-active .hero-atmosphere::before {animation:velocity-light-pass 4.45s .08s ease-in-out both;}
+  .game-intro .motion-hero.atmosphere-active .hero-atmosphere::after {animation:velocity-glow 4.55s ease-in-out both;}
+   .game-intro .motion-hero.atmosphere-active .cipher-stream {animation:cipher-rain-opacity 4.65s ease-out both;}
+  .game-intro .motion-hero.atmosphere-active .cipher-track {
+    animation:cipher-rain-fall var(--rate) var(--phase) linear var(--cycles) both;
+  }
+  .game-intro .motion-hero .title-letter {animation:velocity-type-lock 310ms calc(30ms + var(--letter)*48ms) cubic-bezier(.15,.8,.2,1) both;}
+  .game-intro .motion-hero .lie-emphasis {animation:velocity-lie-ink 610ms 520ms ease-out both;}
+  .game-intro .story.motion-in .scene-atmosphere::before,
+  .game-intro .play-section.motion-in .scene-atmosphere::before {animation:velocity-scene-sweep 1.25s cubic-bezier(.15,.67,.2,1) both;}
+  .game-intro .story.motion-in .scene-atmosphere::after,
+  .game-intro .play-section.motion-in .scene-atmosphere::after {animation:velocity-scene-streak .9s .12s ease-out both;}
+  /* Scroll-managed titles stay visible at rest; animation restarts only on a genuine re-entry. */
+  .game-intro .motion-hero h1.title-ready .title-letter,
+  .game-intro .motion-hero h1.title-ready b,
+  .game-intro .motion-hero h1.title-ready b::before,
+  .game-intro .story h2.title-ready,
+  .game-intro .story h2.title-ready::before,
+  .game-intro .decoded h2.title-ready .score-highlight,
+  .game-intro .decoded h2.title-ready .score-highlight::after {animation:none;}
+  .game-intro .motion-hero h1.title-active .title-letter {animation:velocity-type-lock 310ms calc(35ms + var(--letter)*48ms) cubic-bezier(.15,.8,.2,1) both;}
+  .game-intro .motion-hero h1.title-active b {animation:motion-subtitle 335ms 165ms cubic-bezier(.18,.8,.2,1) both;}
+  .game-intro .motion-hero h1.title-active b::before {animation:motion-rule 300ms 95ms cubic-bezier(.12,.86,.25,1) both;}
+  .game-intro h2.title-active .scroll-title-glyph {
+    animation:velocity-type-lock 320ms calc(20ms + var(--glyph)*28ms) cubic-bezier(.15,.8,.2,1) both;
+  }
+  .game-intro .story h2.title-active::before {transform-origin:left;animation:motion-rule .3s cubic-bezier(.14,.8,.2,1) both;}
+  .game-intro .decoded h2.title-active .score-highlight::after {animation:motion-rule .48s .2s cubic-bezier(.14,.8,.2,1) both;}
+}
+@keyframes velocity-arrival {
+  0% {transform:translate3d(-6%,3%,0) scale(1.31);filter:brightness(.72);}
+  52% {transform:translate3d(-.9%,.1%,0) scale(1.105);filter:brightness(1.025);}
+  100% {transform:translate3d(0,0,0) scale(1.055);filter:brightness(1);}
+}
+@keyframes velocity-camera-episode {
+  0% {transform:translate3d(-6%,3%,0) scale(1.31);filter:brightness(.74);animation-timing-function:cubic-bezier(.13,.76,.22,1);}
+  23% {transform:scale(1.055);filter:brightness(1);}
+  69% {transform:translate3d(-1.2%,.4%,0) scale(1.10);filter:brightness(1);}
+  100% {transform:scale(1.055);filter:brightness(1);}
+}
+/* Each of the five identical pieces takes exactly one downward step per cycle. */
+@keyframes cipher-rain-fall {
+  from {transform:translate3d(0,-20%,0);}
+  to {transform:translate3d(0,0,0);}
+}
+@keyframes cipher-rain-opacity {
+  0% {opacity:var(--idle);}
+  12%,76% {opacity:calc(var(--idle)*1.85);}
+  100% {opacity:var(--idle);}
+}
+@keyframes velocity-light-pass {
+  0% {transform:translate3d(-54%,0,0);opacity:0;}
+  11% {opacity:.82;}
+  31% {transform:translate3d(42%,0,0);opacity:.52;}
+  45%,100% {transform:translate3d(64%,0,0);opacity:0;}
+}
+@keyframes velocity-glow {
+  0%,100% {transform:translate3d(12%,-7%,0);opacity:.35;}
+  56% {transform:translate3d(-11%,6%,0);opacity:.65;}
+}
+@keyframes velocity-type-lock {
+  0% {opacity:.12;transform:translate3d(0,-.25em,0) scaleY(1.08);clip-path:inset(0 0 90% 0);}
+  68% {opacity:1;transform:translate3d(0,.015em,0) scaleY(.97);clip-path:inset(0);}
+  100% {opacity:1;transform:none;clip-path:inset(0);}
+}
+@keyframes velocity-lie-ink {from{color:var(--paper)}55%,100%{color:#ff8876}}
+@keyframes velocity-scene-sweep {
+  0% {transform:translate3d(56%,0,0);opacity:0;}
+  24% {opacity:.9;}
+  68% {opacity:.58;}
+  100% {transform:translate3d(-56%,0,0);opacity:0;}
+}
+@keyframes velocity-scene-streak {
+  0% {transform:translate3d(0,0,0) rotate(-24deg);opacity:0;}
+  25% {opacity:.85;}
+  100% {transform:translate3d(-240%,0,0) rotate(-24deg);opacity:0;}
+}
+@media(max-width:760px) {
+  .game-intro .motion-hero::before {transform-origin:76% 9%;transform:scale(1.04);}
+  .game-intro .hero-atmosphere {
+    height:410px;
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%);
+    mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%);
+  }
+   .game-intro .cipher-stream {left:var(--mx);font-size:12px;}
+  .game-intro .cipher-wide {display:none;}
+  @media(prefers-reduced-motion:no-preference){
+    .game-intro .motion-hero::before {animation-name:velocity-mobile-arrival;}
+    .game-intro .motion-hero.atmosphere-managed::before {animation:none;}
+    .game-intro .motion-hero.atmosphere-active::before {animation:velocity-mobile-episode 4.65s ease-in-out both;}
+  }
+}
+@keyframes velocity-mobile-arrival {
+  0% {transform:translate3d(-9%,2%,0) scale(1.29);filter:brightness(.72);}
+  54% {transform:translate3d(-1%,0,0) scale(1.10);filter:brightness(1.025);}
+  to {transform:scale(1.04);filter:brightness(1);}
+}
+@keyframes velocity-mobile-episode {
+  0% {transform:translate3d(-9%,2%,0) scale(1.29);filter:brightness(.74);animation-timing-function:cubic-bezier(.13,.76,.22,1);}
+  23% {transform:scale(1.04);filter:brightness(1);}
+  70% {transform:translate3d(-1.5%,0,0) scale(1.105);filter:brightness(1);}
+  100% {transform:scale(1.04);filter:brightness(1);}
+}
+@media(prefers-reduced-motion:reduce) {
+  .game-intro .motion-hero::before {animation:none!important;transform:none!important;}
+  .game-intro .hero-atmosphere::before,.game-intro .hero-atmosphere::after,
+  .game-intro .cipher-stream,.game-intro .cipher-track,.game-intro .scene-atmosphere::before,
+  .game-intro .scene-atmosphere::after {animation:none!important;}
+  .game-intro .title-letter,.game-intro .scroll-title-glyph,.game-intro .lie-emphasis,
+  .game-intro .score-highlight,.game-intro .score-highlight::after {animation:none!important;transform:none!important;opacity:1!important;clip-path:none!important;}
+}
+
+/* Briefly substitute glyphs, then lock the real word in its unchanged layout.
+   The display text stays in the DOM; only the decorative overlay changes. */
+.game-intro .title-ready .title-letter,.game-intro .title-ready .scroll-title-glyph {position:relative;}
+@media(prefers-reduced-motion:no-preference) {
+  .game-intro .motion-hero h1.title-active .title-letter,
+  .game-intro h2.title-active .scroll-title-glyph {animation:none;}
+  .game-intro .title-ready .cipher-switching {color:transparent!important;}
+  .game-intro .title-ready .cipher-switching::after {
+    content:attr(data-cipher);position:absolute;inset:0;display:grid;place-items:center;
+    font-family:ui-monospace,Menlo,Consolas,monospace;
+    font-size:.94em;letter-spacing:0;white-space:nowrap;
+    color:#e5bba1;opacity:.88;pointer-events:none;
+    text-shadow:0 0 10px #ed402f33;
+  }
+  .game-intro .motion-hero h1.title-active .title-letter.cipher-locked,
+  .game-intro h2.title-active .scroll-title-glyph.cipher-locked {
+    animation:cipher-lock 185ms cubic-bezier(.16,.78,.25,1) both;
+  }
+}
+@keyframes cipher-lock {
+  0% {transform:translate3d(0,-.1em,0) scaleY(.95);text-shadow:0 0 9px #ed402f58;}
+  100% {transform:none;text-shadow:none;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .game-intro .title-ready .cipher-switching {color:inherit!important;}
+  .game-intro .title-ready .cipher-switching::after {content:none!important;}
+}
+
+/* Logo lockup: tighter word gap, with the lower line aligned to CIPHER's width. */
+.game-intro .motion-hero h1 b {
+  font-size:.46em;
+  word-spacing:-.33em;
+}

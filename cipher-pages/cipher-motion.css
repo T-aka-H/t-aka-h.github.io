@@ -1,0 +1,143 @@
+/* Kinetic introduction: short, single-play arrivals, not a video or a looping animation. */
+.game-intro .hero-context .hero-beat {
+ display:block;
+}
+.game-intro .hero-context .hero-beat:nth-child(3) {
+ color:var(--paper);font-weight:750;
+}
+.game-intro .motion-hero::before {
+ animation:none;transform:scale(1.01);
+}
+.game-intro .motion-hero h1 b {
+ position:relative;border-top:0;padding-top:calc(.28em + 3px);
+}
+.game-intro .motion-hero h1 b::before {
+ content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--pin);
+ transform-origin:left;
+}
+@media (prefers-reduced-motion:no-preference) {
+ /* A rapid montage on arrival. The content becomes fully readable in under one second. */
+ .game-intro .motion-hero::before {
+  animation:motion-hero-image 720ms cubic-bezier(.16,.78,.2,1) both;
+ }
+ .game-intro .motion-hero h1>span {
+  display:block;animation:motion-logo 300ms cubic-bezier(.16,.86,.26,1) both;
+ }
+ .game-intro .motion-hero h1 b {
+  animation:motion-subtitle 320ms 100ms cubic-bezier(.18,.8,.2,1) both;
+ }
+ .game-intro .motion-hero h1 b::before {
+  animation:motion-rule 300ms 95ms cubic-bezier(.12,.86,.25,1) both;
+ }
+ .game-intro .motion-hero .hero-tagline {
+  animation:motion-rise 320ms 210ms cubic-bezier(.16,.78,.2,1) both;
+ }
+ .game-intro .motion-hero .hero-beat {
+  animation:motion-rise 285ms calc(275ms + 65ms * var(--beat)) cubic-bezier(.18,.8,.22,1) both;
+ }
+ .game-intro .motion-hero .hero-actions {
+  animation:motion-rise 300ms 510ms cubic-bezier(.18,.8,.22,1) both;
+ }
+ /* Only an element that's actually in the viewport can receive this class. No JS = all content stays visible. */
+ .game-intro .story h2.motion-in {
+  animation:motion-title 380ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .story h2.motion-in::before {
+  transform-origin:left;animation:motion-rule 280ms cubic-bezier(.12,.86,.25,1) both;
+ }
+ .game-intro .story-visual.motion-in {
+  animation:motion-frame-right 420ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .analyst .story-visual.motion-in {
+  animation-name:motion-frame-left;
+ }
+ .game-intro .interrogation.motion-in .query {
+  animation:motion-rise 260ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .interrogation.motion-in .reply {
+  animation:motion-answer 300ms 120ms cubic-bezier(.17,.82,.22,1) both;
+ }
+ .game-intro .win-routes.motion-in>div {
+  animation:motion-rise 280ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .win-routes.motion-in>div+div {animation-delay:80ms;}
+ .game-intro .result-grid.motion-in .result-player {
+  animation:motion-rise 350ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .result-grid.motion-in .result-player.winner{
+  animation:motion-winner 420ms 80ms cubic-bezier(.16,.8,.2,1) both;
+ }
+ .game-intro .result-grid.motion-in .winner .code-letters .got {
+  animation:motion-letter 260ms calc(100ms + 35ms * var(--letter)) cubic-bezier(.14,.8,.2,1) both;
+ }
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(1){--letter:0}
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(2){--letter:1}
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(3){--letter:2}
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(4){--letter:3}
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(5){--letter:4}
+ .game-intro .result-grid.motion-in .winner .code-letters .got:nth-child(6){--letter:5}
+ .game-intro .play-inner.motion-in{
+  animation:motion-rise 380ms cubic-bezier(.16,.8,.2,1) both;
+ }
+}
+/* No flashing, no ongoing motion. Low travel distance to keep text readable. */
+@keyframes motion-hero-image{
+ from{transform:scale(1.085);filter:brightness(.8);}
+ to{transform:scale(1.01);filter:brightness(1);}
+}
+@keyframes motion-logo{
+ from{clip-path:inset(0 96% 0 0);transform:translateX(-8px);}
+ to{clip-path:inset(0);transform:translateX(0);}
+}
+@keyframes motion-title{
+ from{opacity:.3;transform:translateX(-19px);}
+ to{opacity:1;transform:translateX(0);}
+}
+@keyframes motion-subtitle{
+ from{opacity:.35;transform:translateY(8px);}
+ to{opacity:1;transform:translateY(0);}
+}
+@keyframes motion-rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes motion-rise{
+ from{opacity:.35;transform:translateY(10px);}
+ to{opacity:1;transform:translateY(0);}
+}
+@keyframes motion-frame-right{
+ from{opacity:.62;transform:translateX(18px) scale(.985);}
+ to{opacity:1;transform:translateX(0) scale(1);}
+}
+@keyframes motion-frame-left{
+ from{opacity:.62;transform:translateX(-18px) scale(.985);}
+ to{opacity:1;transform:translateX(0) scale(1);}
+}
+@keyframes motion-answer{
+ from{clip-path:inset(0 94% 0 0);transform:translateX(7px);}
+ to{clip-path:inset(0);transform:translateX(0);}
+}
+@keyframes motion-winner{
+ from{opacity:.65;transform:translateY(7px);box-shadow:inset 0 3px 0 var(--pin),0 0 0 #ed402f00;}
+ 57%{opacity:1;transform:translateY(0);box-shadow:inset 0 3px 0 var(--pin),0 0 35px #ed402f31;}
+ to{opacity:1;transform:translateY(0);box-shadow:inset 0 3px 0 var(--pin),0 0 26px #ed402f19;}
+}
+@keyframes motion-letter{
+ from{opacity:.55;transform:translateY(4px);}
+ to{opacity:1;transform:translateY(0);}
+}
+@media(max-width:760px){
+ .game-intro .motion-hero .hero-context {max-width:100%;}
+ .game-intro .motion-hero::before{transform:none;}
+ @media (prefers-reduced-motion:no-preference) {
+  .game-intro .motion-hero::before{animation-name:motion-hero-mobile;}
+  .game-intro .story-visual.motion-in,.game-intro .analyst .story-visual.motion-in {
+   animation-name:motion-rise;
+  }
+ }
+}
+@keyframes motion-hero-mobile{
+ from{transform:scale(1.045);filter:brightness(.8);}
+ to{transform:none;filter:brightness(1);}
+}
+@media(prefers-reduced-motion:reduce){
+ .game-intro .motion-hero::before {animation:none!important;transform:none!important;}
+ .game-intro .motion-hero *, .game-intro .motion-in,.game-intro .motion-in * {animation:none!important;}
+}

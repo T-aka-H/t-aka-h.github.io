@@ -1,12 +1,105 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CIPHER: 12 Envelopes — Game</title>
-<link rel="alternate" hreflang="ja" href="index.html"><link rel="stylesheet" href="cipher.css">
-</head><body>
+<meta name="description" content="Twelve envelopes. A one-on-one battle of wits. One lie per player, per game. Chase points or crack the code.">
+<link rel="alternate" hreflang="ja" href="index.html">
+<link rel="stylesheet" href="cipher.css">
+<link rel="stylesheet" href="cipher-intro.css">
+<link rel="stylesheet" href="cipher-motion.css">
+<link rel="stylesheet" href="cipher-velocity.css">
+<script src="cipher-motion.js" defer></script>
+<script src="cipher-velocity.js" defer></script>
+<link rel="preload" as="image" href="cipher-keyart.webp">
+</head>
+<body class="game-intro">
 <nav><a href="index-en.html" aria-current="page">Game</a><a href="support-en.html">Support</a><a href="privacy-en.html">Privacy</a><a lang="ja" href="index.html">日本語</a></nav>
-<main><header><h1><span>CIPHER</span><b>12 ENVELOPES</b></h1><p>One lie can swing the odds.</p></header>
-<article><img loading="lazy" width="1320" height="2868" src="04-operative-en.png" alt="Set the trap."><div><small>01 / 03</small><h2>Set the trap.</h2><p>Envelope 12 is worth 12 points. As the Operative, do you trap it or bet your rival will reach for the one next to it?</p></div></article><article><img loading="lazy" width="1320" height="2868" src="05-bluff-en.png" alt="Read the answer."><div><small>02 / 03</small><h2>Read the answer.</h2><p>“Is the trap above 7?” “No.” Your rival can lie once per game. As the Analyst, would you trust that answer and open 8? You can skip the question, too.</p></div></article><article><img loading="lazy" width="1320" height="2868" src="03-decode-13-en.png" alt="Beat 18 with 13."><div><small>03 / 03</small><h2>Beat 18 with 13.</h2><p>Reach 45 points or complete CIPHER first. Three strikes and you’re out. Follow the graph of estimated win probabilities to find the move that turned the game.</p></div></article>
-<section><h2>Play solo or challenge a friend.</h2><p>Learn through guided practice, take on the CPU, pass one phone between two players or play online using Game Center.</p><a href="support-en.html">How to play and connect →</a></section></main>
+<main>
+<header class="cinematic-hero motion-hero">
+  <div class="hero-atmosphere" aria-hidden="true"><span class="cipher-stream" style="--x:3.5%;--mx:4.5%;--rate:0.63s;--cycles:7;--phase:-0.0s;--idle:0.085;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">K7Q4E9X21F0BU5R8H2J6</span><span class="cipher-run">K7Q4E9X21F0BU5R8H2J6</span><span class="cipher-run">K7Q4E9X21F0BU5R8H2J6</span><span class="cipher-run">K7Q4E9X21F0BU5R8H2J6</span><span class="cipher-run">K7Q4E9X21F0BU5R8H2J6</span></span></span><span class="cipher-stream" style="--x:10.65%;--mx:15.6%;--rate:0.77s;--cycles:5;--phase:-0.154s;--idle:0.1;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">9X4B2N7J0Q6AC8L5T3M1</span><span class="cipher-run">9X4B2N7J0Q6AC8L5T3M1</span><span class="cipher-run">9X4B2N7J0Q6AC8L5T3M1</span><span class="cipher-run">9X4B2N7J0Q6AC8L5T3M1</span><span class="cipher-run">9X4B2N7J0Q6AC8L5T3M1</span></span></span><span class="cipher-stream" style="--x:17.8%;--mx:26.7%;--rate:0.51s;--cycles:9;--phase:-0.204s;--idle:0.07;--tint:#ff8b73"><span class="cipher-track"><span class="cipher-run">3F7A9QL20K8VY5E1M4B6</span><span class="cipher-run">3F7A9QL20K8VY5E1M4B6</span><span class="cipher-run">3F7A9QL20K8VY5E1M4B6</span><span class="cipher-run">3F7A9QL20K8VY5E1M4B6</span><span class="cipher-run">3F7A9QL20K8VY5E1M4B6</span></span></span><span class="cipher-stream" style="--x:24.95%;--mx:37.8%;--rate:0.68s;--cycles:6;--phase:-0.408s;--idle:0.11;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">T5N2C8W4FR7JL1A9V3X6</span><span class="cipher-run">T5N2C8W4FR7JL1A9V3X6</span><span class="cipher-run">T5N2C8W4FR7JL1A9V3X6</span><span class="cipher-run">T5N2C8W4FR7JL1A9V3X6</span><span class="cipher-run">T5N2C8W4FR7JL1A9V3X6</span></span></span><span class="cipher-stream" style="--x:32.1%;--mx:48.9%;--rate:0.56s;--cycles:8;--phase:-0.448s;--idle:0.09;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">8L2Q9GD1S6F4Z0AP7VC3</span><span class="cipher-run">8L2Q9GD1S6F4Z0AP7VC3</span><span class="cipher-run">8L2Q9GD1S6F4Z0AP7VC3</span><span class="cipher-run">8L2Q9GD1S6F4Z0AP7VC3</span><span class="cipher-run">8L2Q9GD1S6F4Z0AP7VC3</span></span></span><span class="cipher-stream" style="--x:39.25%;--mx:60.0%;--rate:0.8s;--cycles:5;--phase:-0.0s;--idle:0.12;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">V3M5Q7K1DT8X2P6A4LS9</span><span class="cipher-run">V3M5Q7K1DT8X2P6A4LS9</span><span class="cipher-run">V3M5Q7K1DT8X2P6A4LS9</span><span class="cipher-run">V3M5Q7K1DT8X2P6A4LS9</span><span class="cipher-run">V3M5Q7K1DT8X2P6A4LS9</span></span></span><span class="cipher-stream" style="--x:46.4%;--mx:71.1%;--rate:0.61s;--cycles:7;--phase:-0.122s;--idle:0.08;--tint:#ff8b73"><span class="cipher-track"><span class="cipher-run">L2H9E6Z4C7XB3U1K8VQ5</span><span class="cipher-run">L2H9E6Z4C7XB3U1K8VQ5</span><span class="cipher-run">L2H9E6Z4C7XB3U1K8VQ5</span><span class="cipher-run">L2H9E6Z4C7XB3U1K8VQ5</span><span class="cipher-run">L2H9E6Z4C7XB3U1K8VQ5</span></span></span><span class="cipher-stream" style="--x:53.55%;--mx:82.2%;--rate:0.63s;--cycles:7;--phase:-0.252s;--idle:0.085;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">B6C3X9Q1N4F8T7R2A5V0</span><span class="cipher-run">B6C3X9Q1N4F8T7R2A5V0</span><span class="cipher-run">B6C3X9Q1N4F8T7R2A5V0</span><span class="cipher-run">B6C3X9Q1N4F8T7R2A5V0</span><span class="cipher-run">B6C3X9Q1N4F8T7R2A5V0</span></span></span><span class="cipher-stream" style="--x:60.7%;--mx:93.3%;--rate:0.77s;--cycles:5;--phase:-0.462s;--idle:0.1;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">W9D5L2J7Z6Q3Y1S8N4K0</span><span class="cipher-run">W9D5L2J7Z6Q3Y1S8N4K0</span><span class="cipher-run">W9D5L2J7Z6Q3Y1S8N4K0</span><span class="cipher-run">W9D5L2J7Z6Q3Y1S8N4K0</span><span class="cipher-run">W9D5L2J7Z6Q3Y1S8N4K0</span></span></span><span class="cipher-stream cipher-wide" style="--x:67.85%;--mx:0%;--rate:0.51s;--cycles:9;--phase:-0.408s;--idle:0.07;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">H1P4T7V2C9W8E3R6X5U0</span><span class="cipher-run">H1P4T7V2C9W8E3R6X5U0</span><span class="cipher-run">H1P4T7V2C9W8E3R6X5U0</span><span class="cipher-run">H1P4T7V2C9W8E3R6X5U0</span><span class="cipher-run">H1P4T7V2C9W8E3R6X5U0</span></span></span><span class="cipher-stream cipher-wide" style="--x:75.0%;--mx:0%;--rate:0.68s;--cycles:6;--phase:-0.0s;--idle:0.11;--tint:#ff8b73"><span class="cipher-track"><span class="cipher-run">M9K2X6R8A1D4J0N7W5S3</span><span class="cipher-run">M9K2X6R8A1D4J0N7W5S3</span><span class="cipher-run">M9K2X6R8A1D4J0N7W5S3</span><span class="cipher-run">M9K2X6R8A1D4J0N7W5S3</span><span class="cipher-run">M9K2X6R8A1D4J0N7W5S3</span></span></span><span class="cipher-stream cipher-wide" style="--x:82.15%;--mx:0%;--rate:0.56s;--cycles:8;--phase:-0.112s;--idle:0.09;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">Q6N8V4T1Y9B0H7P3F2C5</span><span class="cipher-run">Q6N8V4T1Y9B0H7P3F2C5</span><span class="cipher-run">Q6N8V4T1Y9B0H7P3F2C5</span><span class="cipher-run">Q6N8V4T1Y9B0H7P3F2C5</span><span class="cipher-run">Q6N8V4T1Y9B0H7P3F2C5</span></span></span><span class="cipher-stream cipher-wide" style="--x:89.3%;--mx:0%;--rate:0.8s;--cycles:5;--phase:-0.32s;--idle:0.12;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">E8C4W9L2V1F3B6Q7Y5T0</span><span class="cipher-run">E8C4W9L2V1F3B6Q7Y5T0</span><span class="cipher-run">E8C4W9L2V1F3B6Q7Y5T0</span><span class="cipher-run">E8C4W9L2V1F3B6Q7Y5T0</span><span class="cipher-run">E8C4W9L2V1F3B6Q7Y5T0</span></span></span><span class="cipher-stream cipher-wide" style="--x:96.45%;--mx:0%;--rate:0.61s;--cycles:7;--phase:-0.366s;--idle:0.08;--tint:#e8d2af"><span class="cipher-track"><span class="cipher-run">R3T7P1K8C2V4N9Q5G0S6</span><span class="cipher-run">R3T7P1K8C2V4N9Q5G0S6</span><span class="cipher-run">R3T7P1K8C2V4N9Q5G0S6</span><span class="cipher-run">R3T7P1K8C2V4N9Q5G0S6</span><span class="cipher-run">R3T7P1K8C2V4N9Q5G0S6</span></span></span></div>
+  <div class="hero-inner">
+  <h1 aria-label="CIPHER: 12 Envelopes"><span class="hero-word" aria-hidden="true"><i class="title-letter" style="--letter:0">C</i><i class="title-letter" style="--letter:1">I</i><i class="title-letter" style="--letter:2">P</i><i class="title-letter" style="--letter:3">H</i><i class="title-letter" style="--letter:4">E</i><i class="title-letter" style="--letter:5">R</i></span><b aria-hidden="true">12 ENVELOPES</b></h1>
+  <p class="hero-tagline">One lie can swing the odds.</p>
+  <p class="hero-context"><span class="hero-beat" style="--beat:0">Twelve envelopes. A one-on-one battle of wits.</span><span class="hero-beat" style="--beat:1">Set a trap. Read the answer. Choose an envelope.</span><span class="hero-beat" style="--beat:2"><span class="lie-emphasis">One lie</span> per player, per game.</span><span class="hero-beat" style="--beat:3">Chase points or crack the code.</span></p>
+<div class="hero-actions"><a class="hero-primary" href="#analyst">The art of deception <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#decoded">How to win <span aria-hidden="true">↓</span></a></div>
+  </div>
+</header>
+
+<article class="story operative" aria-labelledby="operative">
+  <div class="scene-atmosphere" aria-hidden="true"></div>
+  <figure class="story-visual">
+    <img loading="lazy" width="1320" height="2868" src="04-operative-en.png" alt="Game screen showing the Operative setting a trap in envelope 9 out of twelve numbered envelopes">
+  </figure>
+  <div class="story-copy">
+    <h2 id="operative">Set the trap.</h2>
+    <p>Envelope 12 is worth 12 points. As the Operative, you could trap it to stop a rival chasing points. But what if they see it coming?</p>
+    <p>Set your trap elsewhere. <strong>Read your rival’s intentions—and outthink them.</strong></p>
+  </div>
+</article>
+
+<article class="story analyst" aria-labelledby="analyst">
+  <div class="scene-atmosphere" aria-hidden="true"></div>
+  <figure class="story-visual">
+    <img loading="lazy" width="1320" height="2868" src="05-bluff-en.png" alt="Game screen showing the Analyst asking whether the trap is above 7. The CPU answers No, and the screen warns it may be a lie">
+  </figure>
+  <div class="story-copy">
+    <h2 id="analyst">Read the answer.</h2>
+    <div class="interrogation" aria-label="Example question and answer">
+      <div class="query"><span class="qa-label" aria-hidden="true">Q</span><span>Is the trap above 7?</span></div>
+      <div class="reply"><span class="qa-label" aria-hidden="true">A</span><strong>No.</strong></div>
+    </div>
+    <p>If the answer is true, envelope 8 isn’t trapped. But as the Analyst, you know your rival can <strong>lie once per game.</strong></p>
+    <p>Trust the answer and open 8? Doubt it and choose another envelope? Or skip the question entirely.</p>
+    <p class="story-punchline">Lie now, or save it for later? The mere possibility of a lie can make even the truth seem suspicious.</p>
+  </div>
+</article>
+
+<article class="story decoded" aria-labelledby="decoded">
+  <div class="scene-atmosphere" aria-hidden="true"></div>
+  <figure class="story-visual">
+    <img loading="lazy" width="1320" height="2868" src="03-decode-13-en.png" alt="Actual result screen: Player 1 has 18 points and 3 of 6 letters. Player 2 wins with 13 points and all 6 letters decoded. A graph shows estimated win probabilities">
+  </figure>
+  <div class="story-copy">
+    <h2 id="decoded">Beat 18 with <span class="score-highlight">13.</span></h2>
+    <p>Each envelope has a point value and a letter.<br>Under this decoding rule, <strong>win by reaching 45 points first or by completing all six letters of CIPHER before your rival.</strong></p>
+    <div class="win-routes" aria-label="Winning on points or by decoding">
+      <div><span class="route-value">45 pts</span><span class="route-label">Win on points</span></div>
+      <div><span class="route-value">6 letters</span><span class="route-label">Win by decoding</span></div>
+    </div>
+    <p class="loss-rule">Hit three traps and you lose.</p>
+    <div class="result-example">
+      <h3>Actual match result</h3>
+      <div class="result-grid">
+        <div class="result-player">
+          <p class="player-name">PLAYER 1</p>
+          <p class="player-score">18<span> / 45 pts</span></p>
+          <p class="decode-label">Code 3/6</p>
+          <div class="code-letters" aria-hidden="true"><span>C</span><span class="got">I</span><span>P</span><span class="got">H</span><span>E</span><span class="got">R</span></div>
+          <p class="result-status">Incomplete</p>
+        </div>
+        <div class="result-player winner">
+          <p class="player-name">PLAYER 2</p>
+          <p class="player-score">13<span> / 45 pts</span></p>
+          <p class="decode-label">Code 6/6</p>
+          <div class="code-letters" aria-hidden="true"><span class="got">C</span><span class="got">I</span><span class="got">P</span><span class="got">H</span><span class="got">E</span><span class="got">R</span></div>
+          <p class="result-status">WIN · Decoded</p>
+        </div>
+      </div>
+    </div>
+    <p>The winning move was worth just one point. Player 2 completed CIPHER and won with 13 points against 18.</p>
+    <p class="story-punchline">Behind on points? You’re still in the game.</p>
+    <p>After the match, revisit the turning point on a graph of win probabilities estimated from public information.</p>
+  </div>
+</article>
+
+<section class="play-section"><div class="scene-atmosphere" aria-hidden="true"></div><div class="play-inner">
+  <h2>Play solo or challenge a friend.</h2>
+  <p>Start with guided practice. Challenge the CPU, play a friend on one device, or go online with Game Center.</p>
+  <a href="support-en.html">How to play and connect →</a>
+</div></section>
+</main>
 <footer><a href="mailto:trim.hoist.6b@icloud.com">Email support</a><span>© 2027 CIPHER:12Envelopes</span></footer>
-</body></html>
+</body>
+</html>
