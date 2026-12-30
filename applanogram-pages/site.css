@@ -242,3 +242,6 @@ code{display:block;overflow-wrap:anywhere;padding:15px;background:var(--tint);bo
 .editions a{width:min(50%,255px);height:74px;flex-wrap:wrap;align-content:center;gap:7px}
 .editions a span{flex:0 0 100%;text-align:center;font-size:13px;font-weight:500;line-height:1.35;letter-spacing:0}
 @media(max-width:480px){.editions a{height:66px;gap:5px}.editions a span{font-size:clamp(10px,3vw,12px)}}
+
+.autoHero .backupNotice{margin-top:20px;max-width:32em;line-height:1.65;font-size:14px;color:var(--sub);order:6}
+.autoHero .backupNotice b{display:block;color:var(--ink);font-size:15px}
